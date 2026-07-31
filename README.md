@@ -2,7 +2,7 @@
 - 👀 I’m interested in quantum computing
 - 🌱 I’m skilled in data science 
 - 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me on linkedin
+- 📫 How to reach me - linkedin
 - 😄 Pronouns: he/him
 - ⚡ Fun fact: Someone: Are you committed??
                 Me : Yes I committed to github. 🤝😂
